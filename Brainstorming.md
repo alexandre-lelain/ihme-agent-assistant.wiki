@@ -9,7 +9,7 @@
 * Avertissement du prochain métro : détecte les heures de départ habituelles
 * Proposer d'utiliser l'application favorite si on a une pause dans l'agenda
 * Mode avion avant d'aller dormir et désactivation au réveil
-* Réveil intelligent
+* **Réveil intelligent**
   * l'utilisateur demande à l'application de lui programmer un réveil (langage "naturel" : texte, voix)
   * met une musique en lien avec la météo le matin
   * _reconnaissance des heures de coucher pour proposer de programmer un réveil_
