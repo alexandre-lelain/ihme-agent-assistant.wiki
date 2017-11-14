@@ -6,3 +6,24 @@
 
 **Fonctionnalités envisagées :**
 * reconnaître les heures de réveil et de coucher habituelles pour suggérer de programmer un réveil pour le lendemain.
+
+
+### DCP
+
+@startuml
+title DCP
+
+class Assistant
+class Alarm {
+    +time
+    +tune
+    +volume
+}
+class Location
+enum Weather {
+    +SUNNY
+    +RAINY
+    +CLOUDY
+    +...
+}
+@enduml
