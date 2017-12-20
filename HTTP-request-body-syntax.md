@@ -11,6 +11,6 @@ body {
 body {
    sessionId: 'sessionId',
    output: 'output'
-   action: 'action
+   action: 'action'
 }
 ```
