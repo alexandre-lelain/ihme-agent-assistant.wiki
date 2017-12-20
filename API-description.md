@@ -10,7 +10,7 @@ Les différents _endpoints_ de notre API sont :
 * Body : JSON
 ```json
 {
-  "text": "la 1ère réplique de l'utilisateur",
+  text: "la 1ère réplique de l'utilisateur",
 }
 ```
 * Description : Crée un nouveau dialogue  et y ajoute une 1ère réplique de l'utilisateur. Retourne l'id du dialogue créé et la réponse de l'agent à cette réplique.
