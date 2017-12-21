@@ -1,2 +1,2 @@
-* mettre_alarme
-* salut
+* `mettre_alarme`
+* `salut`
