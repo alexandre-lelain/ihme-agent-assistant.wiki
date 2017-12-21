@@ -17,7 +17,7 @@ Les différents _endpoints_ de notre API sont :
 *Réponse : JSON
 ```json
 {
-  "id": "l'id de la nouvelle conversation",
+  "sessionId": "l'id de la nouvelle conversation",
   "type": "text",
   "text": "la réponse de l'agent",
   "confirm": true|false,
@@ -28,7 +28,7 @@ Les différents _endpoints_ de notre API sont :
 
 * Méthode : PUT
 * Paramètres : 
-  * id : l'id du dialogue
+  * sessionId : l'id du dialogue
 * Body : JSON
 ```json
 {
@@ -50,7 +50,7 @@ Les différents _endpoints_ de notre API sont :
 
 * Méthode : PUT
 * Paramètres :
-  * id : l'id du dialogue
+  * sessionId : l'id du dialogue
   * value : "true" ou "false", si on confirme ou non
 * Description : Confirme ou non les informations reconnues par l'agent à l'issue du dialogue. Retourne :
   * l'action à effectuer si `value=true`
@@ -69,6 +69,6 @@ OU
 ```json
 {
   "type": "text",
-  "id": "l'id de la nouvelle conversation",
+  "sessionId": "l'id de la nouvelle conversation",
 }
 ```
