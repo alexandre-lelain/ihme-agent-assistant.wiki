@@ -31,7 +31,7 @@ Les différents _endpoints_ de notre API sont :
 ```json
 {
   "text": "une nouvelle réplique",
-  "sessionId": l'id du dialogue
+  "sessionId": "l'id du dialogue"
 }
 ```
 * Description : Ajoute une nouvelle réplique à un dialogue. Retourne la réponse de l'agent à cette réplique.
