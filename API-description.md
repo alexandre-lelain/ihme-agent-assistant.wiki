@@ -24,15 +24,14 @@ Les différents _endpoints_ de notre API sont :
 }
 ```
 
-## /dialog/{id}/add
+## /dialog/add
 
-* Méthode : PUT
-* Paramètres : 
-  * sessionId : l'id du dialogue
+* Méthode : POST
 * Body : JSON
 ```json
 {
   "text": "une nouvelle réplique",
+  "sessionId": l'id du dialogue
 }
 ```
 * Description : Ajoute une nouvelle réplique à un dialogue. Retourne la réponse de l'agent à cette réplique.
