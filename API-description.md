@@ -21,6 +21,7 @@ Les différents _endpoints_ de notre API sont :
   "type": "text",
   "text": "la réponse de l'agent",
   "confirm": true|false,
+  "error": true|false
 }
 ```
 
@@ -41,6 +42,7 @@ Les différents _endpoints_ de notre API sont :
   "type": "text",
   "text": "la réponse de l'agent",
   "confirm": true|false,
+  "error": true|false
 }
 ```
 
@@ -62,6 +64,7 @@ Les différents _endpoints_ de notre API sont :
     "type": "alarm",
     "datetime": "YYYY-MM-dd HH:mm:ss"
   },
+  "error": true|false
 }
 ```
 OU
@@ -69,5 +72,6 @@ OU
 {
   "type": "text",
   "sessionId": "l'id de la nouvelle conversation",
+  "error": true|false
 }
 ```
