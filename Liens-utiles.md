@@ -12,3 +12,11 @@ Pour simuler une alarme :
 - Utiliser cette clé en paramètre des requêtes aux *endpoints* de l'API
 - Dans la réponse, on a un `weather` avec un `id` : voir https://openweathermap.org/weather-conditions pour le temps correspondant
   - Il faudra mapper tous les codes correspondant à pluie...
+- Utiliser `fetch` pour requêter l'API : 
+```js
+fetch('mon.url').then(
+    // ce qu'on fait si ça marche
+).catch(
+    // ce qu'on fait en cas d'erreur
+)
+```
