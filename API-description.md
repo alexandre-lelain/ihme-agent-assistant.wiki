@@ -28,6 +28,17 @@ Les différents _endpoints_ de notre API sont :
 }
 ```
 
+S'il manque un ou plus parametres :
+```json
+{
+  "sessionId": "sessionId",
+  "type": "text",
+  "text": "la réponse de l'agent",
+  "confirm": "false",
+  "error": "true|false",
+}
+```
+
 ## /dialog/{id}/add
 
 * Méthode : PUT
