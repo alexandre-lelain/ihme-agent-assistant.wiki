@@ -41,6 +41,7 @@ Les différents _endpoints_ de notre API sont :
 Si tous les paramètres sont réunis, alors on renvoie : 
 ```json
 {
+  "sessionId": sessionId,
   "text": "la réponse de l'agent",
   "confirm": true,
   "type": "action",
@@ -55,6 +56,7 @@ Si tous les paramètres sont réunis, alors on renvoie :
 S'il manque un ou plus parametres :
 ```json
 {
+  "sessionId": sessionId,
   "type": "text",
   "text": "la réponse de l'agent",
   "confirm": false,
