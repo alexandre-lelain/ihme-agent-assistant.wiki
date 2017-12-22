@@ -37,41 +37,27 @@ Les différents _endpoints_ de notre API sont :
 ```
 * Description : Ajoute une nouvelle réplique à un dialogue. Retourne la réponse de l'agent à cette réplique.
 * Réponse : JSON
+
+Si tous les paramètres sont réunis, alors on renvoie : 
 ```json
 {
-  "type": "text",
   "text": "la réponse de l'agent",
-  "confirm": true|false,
-  "error": true|false
-}
-```
-
-
-## /dialog/{id}/confirm/{value}
-
-* Méthode : PUT
-* Paramètres :
-  * sessionId : l'id du dialogue
-  * value : "true" ou "false", si on confirme ou non
-* Description : Confirme ou non les informations reconnues par l'agent à l'issue du dialogue. Retourne :
-  * l'action à effectuer si `value=true`
-  * un nouvel id de dialogue (pour recommencer sinon).
-* Réponse : JSON
-```json
-{
+  "confirm": true,
   "type": "action",
   "action": {
     "type": "alarm",
     "datetime": "YYYY-MM-dd HH:mm:ss"
   },
-  "error": true|false
+  "error": true|false,
 }
 ```
-OU
+
+S'il manque un ou plus parametres :
 ```json
 {
   "type": "text",
-  "sessionId": "l'id de la nouvelle conversation",
-  "error": true|false
+  "text": "la réponse de l'agent",
+  "confirm": false,
+  "error": true|false,
 }
 ```
