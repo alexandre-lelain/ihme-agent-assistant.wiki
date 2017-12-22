@@ -2,7 +2,6 @@ Les différents _endpoints_ de notre API sont :
 
 * `/dialog/create`
 * `/dialog/{id}/add`
-* `/dialog/{id}/confirm/{value}`
 
 ## /dialog/create
 
