@@ -14,9 +14,9 @@ Pour simuler une alarme :
   - Il faudra mapper tous les codes correspondant à pluie...
 - Utiliser `fetch` pour requêter l'API : 
 ```js
-fetch('mon.url').then(
+fetch('mon.url').then(function() {
     // ce qu'on fait si ça marche
-).catch(
+}).catch(function() {
     // ce qu'on fait en cas d'erreur
-)
+})
 ```
