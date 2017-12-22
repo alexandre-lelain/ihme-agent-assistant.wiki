@@ -25,7 +25,7 @@ Les différents _endpoints_ de notre API sont :
 }
 ```
 
-## /dialog/:id/add
+## /dialog/{id}/add
 
 * Méthode : PUT
 * parametres: "sessionId": "l'id du dialogue"
