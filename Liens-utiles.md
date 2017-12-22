@@ -10,3 +10,5 @@ Pour simuler une alarme :
 - Se connecter sur le site https://home.openweathermap.org/ (login/mdp de l'adresse mail commune)
 - Accéder au profil > <kbd>API Keys</kbd> pour voir la clé unique liée au compte
 - Utiliser cette clé en paramètre des requêtes aux *endpoints* de l'API
+- Dans la réponse, on a un `weather` avec un `id` : voir https://openweathermap.org/weather-conditions pour le temps correspondant
+  - Il faudra mapper tous les codes correspondant à pluie...
