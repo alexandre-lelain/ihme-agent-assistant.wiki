@@ -13,15 +13,18 @@ Les différents _endpoints_ de notre API sont :
   "text": "la 1ère réplique de l'utilisateur",
 }
 ```
-* Description : Crée un nouveau dialogue  et y ajoute une 1ère réplique de l'utilisateur. Retourne l'id du dialogue créé et la réponse de l'agent à cette réplique.
-*Réponse : JSON
+* Description : Crée un nouveau dialogue  et y ajoute une 1ère réplique de l'utilisateur. Retourne l'id du dialogue créé et la réponse de l'agent à cette réplique.Si tous les paramètres sont réunis, alors on renvoie : 
 ```json
 {
-  "sessionId": "l'id de la nouvelle conversation",
-  "type": "text",
+  "sessionId": "sessionId",
   "text": "la réponse de l'agent",
-  "confirm": "true|false",
-  "error": "true|false"
+  "confirm": "true",
+  "type": "action",
+  "action": {
+    "type": "alarm",
+    "datetime": "YYYY-MM-dd HH:mm:ss"
+  },
+  "error": "true|false",
 }
 ```
 
