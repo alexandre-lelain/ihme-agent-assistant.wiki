@@ -20,8 +20,8 @@ Les différents _endpoints_ de notre API sont :
   "sessionId": "l'id de la nouvelle conversation",
   "type": "text",
   "text": "la réponse de l'agent",
-  "confirm": true|false,
-  "error": true|false
+  "confirm": "true|false",
+  "error": "true|false"
 }
 ```
 
@@ -41,25 +41,25 @@ Les différents _endpoints_ de notre API sont :
 Si tous les paramètres sont réunis, alors on renvoie : 
 ```json
 {
-  "sessionId": sessionId,
+  "sessionId": "sessionId",
   "text": "la réponse de l'agent",
-  "confirm": true,
+  "confirm": "true",
   "type": "action",
   "action": {
     "type": "alarm",
     "datetime": "YYYY-MM-dd HH:mm:ss"
   },
-  "error": true|false,
+  "error": "true|false",
 }
 ```
 
 S'il manque un ou plus parametres :
 ```json
 {
-  "sessionId": sessionId,
+  "sessionId": "sessionId",
   "type": "text",
   "text": "la réponse de l'agent",
-  "confirm": false,
-  "error": true|false,
+  "confirm": "false",
+  "error": "true|false",
 }
 ```
