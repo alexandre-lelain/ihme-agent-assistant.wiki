@@ -17,13 +17,13 @@ Les différents _endpoints_ de notre API sont :
 {
   "sessionId": "sessionId",
   "text": "la réponse de l'agent",
-  "confirm": "true",
+  "confirm": true,
   "type": "action",
   "action": {
     "type": "alarm",
     "datetime": "YYYY-MM-dd HH:mm:ss"
   },
-  "error": "true|false",
+  "error": true|false,
 }
 ```
 
@@ -33,8 +33,8 @@ S'il manque un ou plus parametres :
   "sessionId": "sessionId",
   "type": "text",
   "text": "la réponse de l'agent",
-  "confirm": "false",
-  "error": "true|false",
+  "confirm": false,
+  "error": true|false,
 }
 ```
 
@@ -56,13 +56,13 @@ Si tous les paramètres sont réunis, alors on renvoie :
 {
   "sessionId": "sessionId",
   "text": "la réponse de l'agent",
-  "confirm": "true",
+  "confirm": true,
   "type": "action",
   "action": {
     "type": "alarm",
     "datetime": "YYYY-MM-dd HH:mm:ss"
   },
-  "error": "true|false",
+  "error": true|false,
 }
 ```
 
@@ -72,7 +72,7 @@ S'il manque un ou plus parametres :
   "sessionId": "sessionId",
   "type": "text",
   "text": "la réponse de l'agent",
-  "confirm": "false",
-  "error": "true|false",
+  "confirm": false,
+  "error": true|false,
 }
 ```
